@@ -1,0 +1,15 @@
+name: "CI - DEV"
+
+on:
+  push:
+    branches-ignore:
+      - "main"
+      - "master"
+
+jobs:
+  hello:
+    name: "Hello World"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "step 1"
+        run: echo "Hello World FROM Github Actions !"
