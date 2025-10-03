@@ -11,3 +11,8 @@ $result = mysqli_query($mysqli, "DELETE FROM users WHERE id = $id");
 
 // Redirect to the main display page (index.php in our case)
 header("Location:index.php");
+
+// Test PHPStan
+function test(): void {
+    notExistingFunction();
+}
